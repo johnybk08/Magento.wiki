@@ -1,5 +1,4 @@
-Welcome to the Magento wiki!
-
+`
 delete from url_rewrite where entity_type = 'product';
 delete from url_rewrite where entity_type = 'category';
 delete from catalog_product_entity;
@@ -94,5 +93,7 @@ TRUNCATE TABLE `report_viewed_product_aggregated_daily`;
 TRUNCATE TABLE `report_viewed_product_aggregated_monthly`;
 TRUNCATE TABLE `report_viewed_product_aggregated_yearly`;
 TRUNCATE TABLE `report_viewed_product_index`;
+
+
 TRUNCATE TABLE inventory_low_stock_notification_configuration;
-SET FOREIGN_KEY_CHECKS = 1;
+SET FOREIGN_KEY_CHECKS = 1;`
