@@ -8,8 +8,8 @@ https://support.google.com/merchants/answer/176793
 ![Claim website](https://user-images.githubusercontent.com/4607382/126584912-a269939a-946f-462f-88a2-4f98d8e16588.png)
 
 
-Notes:
-You can only have one website per Merchant Center account. Have more than one website? Set up an advanced account. https://support.google.com/merchants/answer/188487
+**Notes:**
+**You can only have one website per Merchant Center account. Have more than one website? Set up an advanced account**. https://support.google.com/merchants/answer/188487
 ### Setup Product Feed
 Product -> Setup multiple products -> See all methods -> Select type Upload (using SFTP) 
 
