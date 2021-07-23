@@ -22,6 +22,8 @@ Product -> Setup multiple products -> See all methods -> Select type Upload (usi
 
 with Feed settings, set file name same as the output File Name in Profile from Magento.
 
+refer https://amasty.com/docs/doku.php?id=magento_2:product_feed to setup profile in Magento
+
 ### setup SFTP
 get SFTP info
 
