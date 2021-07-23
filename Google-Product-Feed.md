@@ -19,3 +19,15 @@ Product -> Setup multiple products -> See all methods -> Select type Upload (usi
 ![](https://user-images.githubusercontent.com/4607382/126585073-c4144742-6866-4961-9edd-21890d1fb459.png)
 
 ![](https://user-images.githubusercontent.com/4607382/126585082-6061c42b-18e8-46f1-b4c3-f99b0d506349.png)
+
+with Feed settings, set file name same as the output File Name in Profile from Magento.
+
+### setup SFTP
+get SFTP info
+
+![](https://user-images.githubusercontent.com/4607382/126735712-c959b4c5-037e-48dc-977c-e6cb6bf6ad82.png)
+
+Result 
+
+![](https://user-images.githubusercontent.com/4607382/126735479-8e5344e6-dfb5-4852-b01c-bf9b4d855387.png)
+
