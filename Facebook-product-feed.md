@@ -10,6 +10,12 @@
 
 ![image](https://user-images.githubusercontent.com/4607382/126736425-827a3320-a0d1-4de7-8071-f05d956a6191.png)
 
+Use the output file from Magento.
+
+Refer
+
+https://amasty.com/docs/doku.php?id=magento_2:product_feed
+
 ![image](https://user-images.githubusercontent.com/4607382/126736532-eae9c2f3-0407-432f-86c8-e3ae3275d42c.png)
 
 ![image](https://user-images.githubusercontent.com/4607382/126736597-e306943f-55aa-4c80-98e2-71ff063c34aa.png)
