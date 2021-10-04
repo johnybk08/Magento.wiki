@@ -1,6 +1,4 @@
-<?php
-
-
+``
 function isValidName($nameValue)
     {
         if ($nameValue != null) {
@@ -17,3 +15,4 @@ echo '☏ - Doe: '. isValidName('☏ - Doe') .PHP_EOL;
 echo '⚐ $(date): '.isValidName('⚐ $(date)') .PHP_EOL;
 echo '🤷:'. isValidName('🤷') .PHP_EOL;
 echo '����:'. isValidName('����') .PHP_EOL;
+``
